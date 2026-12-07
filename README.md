@@ -47,4 +47,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/dev-ahmed-ragab/leetcode/tree/master/0347-top-k-frequent-elements) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/dev-ahmed-ragab/leetcode/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
